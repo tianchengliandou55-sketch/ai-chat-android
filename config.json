@@ -5,7 +5,7 @@
     "signature_sha256": [
       "7530b06c6c984365ab794c1ce39a679112fff65574f385532090fa05b1b50be4"
     ],
-    "min_version": "2.8"
+    "min_version": "2.9"
   },
   "公告": {
     "id": "n20261227",
@@ -14,13 +14,13 @@
     "body": "测试公告。"
   },
   "更新公告": {
-    "version": "2.8",
+    "version": "2.9",
     "build": 13,
     "force": 0,
     "notes": [
       "测试更新公告"
     ],
     "apk": "https://把这里换成APK直链/AI聊天-2.8.apk",
-    "apk_sha256": "aa45dc27a350de35aa78708bce9cee1477133e0a2f66a58369eb238001b86017"
+    "apk_sha256": "97df3cbb717d16bc65012310c43de2a143d5dd88c2e9cf43f1a59700d46b2d34"
   }
 }
