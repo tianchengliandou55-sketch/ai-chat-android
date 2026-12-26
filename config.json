@@ -1,26 +1,26 @@
 {
+  "选择": 1,
   "应用": {
     "package": "td.yu.com",
     "signature_sha256": [
       "7530b06c6c984365ab794c1ce39a679112fff65574f385532090fa05b1b50be4"
     ],
-    "min_version": "3.1"
+    "min_version": "3.2"
   },
   "公告": {
-    "id": "n20261227b",
+    "id": "n20261227",
     "title": "公告",
     "date": "2026-12-27",
-    "body": "如果你看到这条弹窗，说明手机已经能正常拉到 config.json。\n\n关掉它之后，紧接着应该弹出 3.1 的更新。"
+    "body": "把这里换成你的公告正文。\n换行用 \\n。"
   },
   "更新公告": {
-    "version": "3.1",
-    "build": 15,
-    "force": 1,
+    "version": "3.2",
+    "build": 16,
+    "force": 0,
     "notes": [
-      "删掉设置页两处硬编码 v2.1",
-      "「选择」不写时公告和更新都生效"
+      "把这里换成这一版的更新说明"
     ],
-    "apk": "https://raw.githubusercontent.com/tianchengliandou55-sketch/ai-chat-android/main/AI%E8%81%8A%E5%A4%A9-3.1.apk",
-    "apk_sha256": "7c07620fbf2179d9fdff81ee6518bbdfcc9ee3a3afd53c928b7eefdb5f77bec2"
+    "apk": "https://raw.githubusercontent.com/tianchengliandou55-sketch/ai-chat-android/main/AI%E8%81%8A%E5%A4%A9-3.2.apk",
+    "apk_sha256": "d740042b7c6ee4ddbaf6ac06a5ffdd5a88daa7c2d308b1c7a73dc1df0c3aee92"
   }
 }
