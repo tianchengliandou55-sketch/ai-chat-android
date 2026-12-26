@@ -1,26 +1,25 @@
 {
-  "选择": 1,
   "应用": {
     "package": "td.yu.com",
     "signature_sha256": [
       "7530b06c6c984365ab794c1ce39a679112fff65574f385532090fa05b1b50be4"
     ],
-    "min_version": "3.2"
+    "min_version": "3.8"
   },
   "公告": {
-    "id": "n20261227",
+    "id": "n20261227i",
     "title": "公告",
     "date": "2026-12-27",
-    "body": "把这里换成你的公告正文。\n换行用 \\n。"
+    "body": "看到这条说明手机能正常拉到 config.json。点「确认公告」才会关。"
   },
   "更新公告": {
-    "version": "3.2",
-    "build": 16,
+    "version": "3.8",
+    "build": 22,
     "force": 0,
     "notes": [
-      "把这里换成这一版的更新说明"
+      "聊天页删掉「开场白 / 自我介绍 / 问心情」那一排"
     ],
-    "apk": "https://raw.githubusercontent.com/tianchengliandou55-sketch/ai-chat-android/main/AI%E8%81%8A%E5%A4%A9-3.2.apk",
-    "apk_sha256": "d740042b7c6ee4ddbaf6ac06a5ffdd5a88daa7c2d308b1c7a73dc1df0c3aee92"
+    "apk": "https://raw.githubusercontent.com/tianchengliandou55-sketch/ai-chat-android/main/AI%E8%81%8A%E5%A4%A9-3.8.apk",
+    "apk_sha256": "9640606d4fc5a3499292a18896ccbf2cc186b5e325327674d8bf686858f81a2f"
   }
 }
