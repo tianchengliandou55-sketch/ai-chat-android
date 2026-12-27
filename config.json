@@ -1,31 +1,26 @@
 {
-  "选择": 1,
   "应用": {
     "package": "td.yu.com",
     "signature_sha256": [
       "7530b06c6c984365ab794c1ce39a679112fff65574f385532090fa05b1b50be4"
     ],
-    "min_version": "4.4"
+    "min_version": "4.6"
   },
   "公告": {
-    "id": "n20261227v44",
-    "title": "4.4：模型选择按 Key 分栏，弹窗全部自绘",
+    "id": "n20261227v46c",
+    "title": "4.6：加了极速模式，首字更快",
     "date": "2026-12-27",
-    "body": "1. 模型选择页上面先选 Key：一条 Key 一个标签，写着厂商名和 Key 后四位，两条同名 Key 也分得清。\n2. 选好哪条 Key，下面就只列这条 Key 的模型，不再混在一起。\n3. 模型名单每次进页面都现场向接口 /models 重新拉，不吃旧缓存；拉不到会直接写清是接口报错还是连不上。\n4. 免费/付费只看名字：带 free 段就是免费，其余一律标付费。\n5. 新增 NVIDIA NIM 识别：nvapi- 开头的 Key 自动带出地址，粘贴即用。\n6. 去掉了「按厂商筛选」和里面的「全部厂商」。\n7. 所有需要选一项的地方改成自家底部面板，不再弹系统单选框。"
+    "body": "1. 聊天设置新增「极速模式（关掉模型思考）」：请求会带 reasoning_effort: none，让模型跳过思考直接出正文。\n2. 免费额度那两款千问默认都是先思考再回，实测首字从 14.7 秒降到 9.7 秒，省三分之一时间。\n3. 这个开关只对 Inferway / 自定义地址生效，别家厂商不会带这个参数，避免有些服务商严格校验直接报 400。\n4. 觉得回答变浅、变敷衍，把开关关掉就恢复原样。\n5. 群聊仍然保持已移除状态。"
   },
   "更新公告": {
-    "version": "4.4",
-    "build": 27,
+    "version": "4.6",
+    "build": 29,
     "force": 1,
     "notes": [
-      "模型选择改成和 DeepSeek 一样：上面先选 Key（一条 Key 一个标签，带后四位），下面只列这条 Key 的模型",
-      "模型名单每次都现场向接口 /models 拉取，不再吃旧缓存，拉不到会直接写原因",
-      "免费/付费只看名字：带 free 段就是免费，其余一律标付费",
-      "新增 NVIDIA NIM 识别：nvapi- 开头的 Key 自动带出 integrate.api.nvidia.com/v1",
-      "去掉按厂商筛选和「全部厂商」",
-      "所有选择项改成自家底部面板，不再弹系统单选框（检查频率等）"
+      "新增「极速模式（关掉模型思考）」，默认开，首字快三分之一",
+      "只对 Inferway / 自定义地址生效，不动别家厂商"
     ],
-    "apk": "https://github.com/tianchengliandou55-sketch/ai-chat-android/releases/download/AI%E8%81%8A%E5%A4%A9/AI.-4.4.apk",
-    "apk_sha256": "a87a7297275dfcb57acd0fae0761dbab9b93482dc7bb28fc2e0272325c2e2929"
+    "apk": "https://github.com/tianchengliandou55-sketch/ai-chat-android/releases/download/AI%E8%81%8A%E5%A4%A9/AI.-4.6.apk",
+    "apk_sha256": "aca8d6b69fef6d9328259b5be95e0e97f8e0eba926c016a3860179005fc118d1"
   }
 }
