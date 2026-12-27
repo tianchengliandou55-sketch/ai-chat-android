@@ -7,10 +7,10 @@
     "min_version": "3.8"
   },
   "公告": {
-    "id": "n20261227i",
+    "id": "n20261227j",
     "title": "公告",
     "date": "2026-12-27",
-    "body": "看到这条说明手机能正常拉到 config.json。点「确认公告」才会关。"
+    "body": "这一次相比上一次UI大改，新增液态玻璃效果，优化云端拉取，优化国内外AI厂商API key的识别能力。"
   },
   "更新公告": {
     "version": "3.8",
@@ -20,6 +20,6 @@
       "聊天页删掉「开场白 / 自我介绍 / 问心情」那一排"
     ],
     "apk": "https://github.com/tianchengliandou55-sketch/ai-chat-android/releases/download/AI%E8%81%8A%E5%A4%A9/AI.-3.8.apk",
-    "apk_sha256": "9640606d4fc5a3499292a18896ccbf2cc186b5e325327674d8bf686858f81a2f"
+    "apk_sha256": "9640606d4fc5a3499292a18896ccbf2cc186b5e325327674d8bf686858f81a2g"
   }
 }
