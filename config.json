@@ -2,24 +2,28 @@
   "应用": {
     "package": "td.yu.com",
     "signature_sha256": [
-      "7530b06c6c984365ab794c1ce39a679112fff65574f385532090fa05b1b50be4w"
+      "7530b06c6c984365ab794c1ce39a679112fff65574f385532090fa05b1b50be4"
     ],
-    "min_version": "3.8"
+    "min_version": "4.0"
   },
   "公告": {
-    "id": "n20261227j",
-    "title": "公告",
+    "id": "n20261227m",
+    "title": "4.0 更新了",
     "date": "2026-12-27",
-    "body": "这一次相比上一次UI大改，新增液态玻璃效果，优化云端拉取，优化国内外AI厂商API key的识别能力。"
+    "body": "1. 完整性校验：签名/包名和清单对不上，顶部会拉下一条红条，一直挂着不消失；安装包哈希也对不上就再叠一条。\n2. 更新改成应用内下载 + 校验 SHA-256，哈希不对直接删包不装；仓库里没传包会明说 HTTP 404。\n3. 配置拉取改镜像并行竞速，冷启动先用上次缓存秒开，不再干等一分钟。\n4. 新增「流畅模式」（默认开）：大面积毛玻璃换半透明厚底、光斑停动画，滚动跟手。\n5. 底栏液态玻璃：动效慢一倍、按下去更大更突出、折射交还组件自绘。"
   },
   "更新公告": {
-    "version": "3.8",
-    "build": 22,
+    "version": "4.0",
+    "build": 23,
     "force": 0,
     "notes": [
-      "聊天页删掉「开场白 / 自我介绍 / 问心情」那一排"
+      "完整性校验红条常驻（签名 / 安装包哈希各一条，可同时出现）",
+      "更新走应用内下载并校验 SHA-256",
+      "镜像并行拉取 + 冷启动缓存，不再等一分钟",
+      "流畅模式：滚动不卡",
+      "底栏液态玻璃慢一倍、更大、折射修好"
     ],
-    "apk": "https://github.com/tianchengliandou55-sketch/ai-chat-android/releases/download/AI%E8%81%8A%E5%A4%A9/AI.-3.8.apk",
-    "apk_sha256": "9640606d4fc5a3499292a18896ccbf2cc186b5e325327674d8bf686858f81a2f"
+    "apk": "https://raw.githubusercontent.com/tianchengliandou55-sketch/ai-chat-android/main/AI%E8%81%8A%E5%A4%A9-4.0.apk",
+    "apk_sha256": "fadf5c3da9efea4cba64693db5669c2b57be8a03203f37a1eb6d7b80b2be26a2"
   }
 }
