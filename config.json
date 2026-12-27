@@ -2,7 +2,7 @@
   "应用": {
     "package": "td.yu.com",
     "signature_sha256": [
-      "7530b06c6c984365ab794c1ce39a679112fff65574f385532090fa05b1b50be4"
+      "7530b06c6c984365ab794c1ce39a679112fff65574f385532090fa05b1b50be4w"
     ],
     "min_version": "3.8"
   },
@@ -20,6 +20,6 @@
       "聊天页删掉「开场白 / 自我介绍 / 问心情」那一排"
     ],
     "apk": "https://github.com/tianchengliandou55-sketch/ai-chat-android/releases/download/AI%E8%81%8A%E5%A4%A9/AI.-3.8.apk",
-    "apk_sha256": "9640606d4fc5a3499292a18896ccbf2cc186b5e325327674d8bf686858f81a2g"
+    "apk_sha256": "9640606d4fc5a3499292a18896ccbf2cc186b5e325327674d8bf686858f81a2f"
   }
 }
