@@ -15,13 +15,13 @@
   "更新公告": {
     "version": "4.0",
     "build": 23,
-    "force": 0,
+    "force": 1,
     "notes": [
       "完整性校验红条常驻（签名 / 安装包哈希各一条，可同时出现）",
       "更新走应用内下载并校验 SHA-256",
       "镜像并行拉取 + 冷启动缓存，不再等一分钟",
       "流畅模式：滚动不卡",
-      "底栏液态玻璃慢一倍、更大、折射修好"
+      "底栏液态玻璃慢一倍、更大"
     ],
     "apk": "https://raw.githubusercontent.com/tianchengliandou55-sketch/ai-chat-android/main/AI%E8%81%8A%E5%A4%A9-4.0.apk",
     "apk_sha256": "fadf5c3da9efea4cba64693db5669c2b57be8a03203f37a1eb6d7b80b2be26a2"
